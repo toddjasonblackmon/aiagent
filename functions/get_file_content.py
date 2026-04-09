@@ -1,8 +1,6 @@
 import os
 from config import MAX_CHARS
 
-MAX_CHARS = 10000
-
 def get_file_content(working_directory, file_path):
     try:
         working_dir_abs = os.path.abspath(working_directory)
